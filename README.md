@@ -1,9 +1,9 @@
-# Olá, eu sou o [Seu Nome]! 👋
+# Olá, eu sou o Noah! 👋
 
 ### 👨‍🏫 Sobre Mim
-- 🎓 Sou aluno do curso de **[Nome do seu Curso]** na instituição **[Nome da Escola/Faculdade]**.
-- 💡 Atualmente estou focado em aprender **[Tecnologia 1]** e **[Tecnologia 2]**.
-- 🎯 Meu objetivo é me tornar um desenvolvedor **[Frontend / Backend / Fullstack]**.
+- 🎓 Sou aluno do curso de **Desenvolvimento de Sistemas** na instituição **Etec Jardim Ângela**.
+- 💡 Atualmente estou focado em aprender **C#**, **SQL** e **MySQL**.
+- 🎯 Meu objetivo é me tornar um desenvolvedor **Backend**.
 - 🌱 No momento, estou desenvolvendo projetos práticos para aplicar meus conhecimentos em lógica e estrutura de dados.
 
 ---
