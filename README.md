@@ -36,5 +36,5 @@ Aqui estão as tecnologias que venho estudando e utilizando em meus projetos:
 ---
 
 ### 📫 Como me encontrar
-- 📧 Email: [noahduartealves@gmail.com]
+- 📧 Email: noahduartealves@gmail.com
 - 💼 LinkedIn: [link-para-seu-linkedin]
