@@ -26,15 +26,14 @@ Aqui estão as tecnologias que venho estudando e utilizando em meus projetos:
 | Projeto | Descrição | Tecnologias |
 | :--- | :--- | :--- |
 | [Nome do Projeto 1](link-para-o-repositorio) | Breve descrição do que o sistema faz. | HTML, CSS, JS |
-| [Nome do Projeto 2](link-para-o-repositorio) | Sistema de cadastro feito em aula. | PHP, MySQL |
 
 ---
 
 ### 📊 Estatísticas do GitHub
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=[SEU-USUARIO-AQUI]&show_icons=true&theme=dracula)
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=[noah-d-a]&show_icons=true&theme=dracula)
 
 ---
 
 ### 📫 Como me encontrar
-- 📧 Email: [seuemail@provedor.com]
+- 📧 Email: [noahduartealves@gmail.com]
 - 💼 LinkedIn: [link-para-seu-linkedin]
